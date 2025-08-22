@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Holiday App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <h1 id="logo">Holiday Find</h1>
+    </nav>
+
+    <div class="container">
+      <div class="card">
+        <h2>Select Date</h2>
+
+        <form>
+            <select>
+                <option value="IN">India</option>
+                <option value="US">United States</option>
+                <option value="CN">Canada</option>
+                <option value="AU">Australia</option>
+                <option value="JP">Japan</option>
+                <option value="IT">Italy</option>
+                <option value="SA">Saudi Arabia</option>
+                <option value="PK">Pakistan</option>
+                <option value="ZA">South Africa</option>
+                <option value="UK">United Kingdom (Great Britain)</option>
+            </select>
+          <input type="date" required />
+          <button>Search</button>
+        </form>
+      </div>
+
+      <div class="holiday-card d-none">
+        <h1 id="holiday"></h1>
+        <p>31-02-2005</p>
+
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
